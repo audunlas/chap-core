@@ -12,3 +12,4 @@ Here is an [example of a valid MLproject file](https://github.com/dhis2-chap/min
 The MLproject file can specify a docker image or Python virtual environment that will be used when running the commands. 
 An example of this is the [MLproject file](https://github.com/dhis2-chap/minimalist_example_r/blob/main/MLproject) contained within our minimalist_example_r.
 
+Optionally, the train and predict entry points can accept a `model_config` parameter to define the model's hyperparameters for tuning in the CHAP Modelling app and to specify additional covariates. An example of this can be found in [minimal_template_example](https://github.com/chap-models/minimal_template_example).

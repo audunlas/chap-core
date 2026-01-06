@@ -30,6 +30,8 @@ If the above command runs without any error messages, you have successfully eval
 
 A folder `runs/model_name/latest` should also have been generated that contains copy of your model directory along with data files used. This can be useful to inspect if something goes wrong.
 
+If you have specified a `model_config` in the `MLproject`, you need to add `--model-configuration-yaml` to the command with a directory to a yaml file configuring hyperparameters. An example of this can be found in [minimal_template_example](https://github.com/chap-models/minimal_template_example).
+
 ### (Experimental:) Passing model-specific options to the model
 
 We are currently working on experimental functionality for passing options and other parameters through Chap to the model.
